@@ -1,0 +1,17 @@
+{
+  "name": "url4pfs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=esm --outfile=build/app.bundle.js"
+  },
+  "dependencies": {
+    "@helia/http": "^1.0.0",
+    "@helia/unixfs": "^2.0.0",
+    "blockstore-idb": "^1.0.0",
+    "blockstore-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}
